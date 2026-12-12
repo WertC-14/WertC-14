@@ -27,7 +27,7 @@
 ## Kullandıklarım
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rust,c,py,linux,html,css,git,githubactions&perline=8" alt="Rust, C, Python, Linux, HTML, CSS, Git, GitHub Actions">
+  <img src="https://skillicons.dev/icons?i=rust,c,py,linux,git,githubactions&perline=6" alt="Rust, C, Python, Linux, Git, GitHub Actions">
 </p>
 
 ## Öne çıkan proje
